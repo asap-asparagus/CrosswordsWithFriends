@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CrosswordsWithFriends/static/css/main.69dc879a.css",
+    "main.js": "/CrosswordsWithFriends/static/js/main.18eab61b.js",
+    "static/js/453.37f760f6.chunk.js": "/CrosswordsWithFriends/static/js/453.37f760f6.chunk.js",
+    "index.html": "/CrosswordsWithFriends/index.html",
+    "main.69dc879a.css.map": "/CrosswordsWithFriends/static/css/main.69dc879a.css.map",
+    "main.18eab61b.js.map": "/CrosswordsWithFriends/static/js/main.18eab61b.js.map",
+    "453.37f760f6.chunk.js.map": "/CrosswordsWithFriends/static/js/453.37f760f6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.69dc879a.css",
+    "static/js/main.18eab61b.js"
+  ]
+}
