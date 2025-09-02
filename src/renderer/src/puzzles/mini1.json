@@ -1,0 +1,23 @@
+{
+  "title": "Mini Puzzle 1",
+  "clues": {
+    "across": {
+      "1": "Icon of the Cuban Revolution",
+      "4": "Sound of a fall",
+      "5": "Sound of a spring",
+      "6": "How far an electric vehicle can go before recharging",
+      "7": "GPS lines; abbr"
+    },
+    "down": {
+      "1": "Goatees grow on them",
+      "2": "Like a deadlocked jury",
+      "3": "Slight advantage",
+      "4": "Mushroom-headed character of the Mario games",
+      "5": "Sound of winter"
+    }
+  },
+  "answers": {
+    "across": { "1": "CHE", "4": "THUD", "5": "BOING","6": "RANGE", "7": "RDS" },
+    "down": { "1": "CHINS", "2": "HUNG", "3": "EDGE", "4": "TOAD", "5": "BRR" }
+  }
+}
